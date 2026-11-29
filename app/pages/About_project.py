@@ -1,4 +1,12 @@
 
+"""
+About CinePredict
+
+Provides an overview of the project, including its objectives, MovieLens
+dataset, machine learning workflow, model evaluation results, recommendation
+approach, and technologies used.
+"""
+
 import streamlit as st
 
 st.set_page_config(

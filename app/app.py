@@ -1,3 +1,13 @@
+"""
+CinePredict - Main Streamlit Application
+
+Provides the main Movie Rating Prediction interface, allowing users to
+select a MovieLens user and movie and predict their expected rating
+using the trained Linear Regression model.
+
+Also serves as the main entry point for navigating the application.
+"""
+
 
 import streamlit as st
 import pandas as pd

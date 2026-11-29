@@ -1,3 +1,13 @@
+"""
+Movie Recommendation Page
+
+Recommends movies based on cosine similarity between movie rating patterns.
+Excludes movies already rated by the selected user and ranks the remaining
+recommendations using predicted ratings from the trained ML model.
+
+Displays the top 5 recommendations through the Streamlit interface.
+"""
+
 
 import streamlit as st
 import pandas as pd
