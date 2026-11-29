@@ -22,6 +22,20 @@ Instead of relying on a single recommendation technique, the project combines:
 - Item-based collaborative filtering using cosine similarity.
 - A Streamlit interface for interactive predictions and recommendations.
 
+## Application Screenshots
+
+### Rating Predictor
+![Rating Predictor](Screenshots/Cinepredict_Home_page.png)
+
+### Movie Recommendations
+![Movie Recommendations](Screenshots/Movie-recommendations.png)
+
+### User Rating prediction
+![Rating prediction](Screenshots/User_rating_prediction.png)
+
+### About Project
+![About Section](Screenshots\Movie_recommendations_based_user&Movie.png)
+
 ### Key Features
 
 - Predict estimated ratings for selected users and movies.
