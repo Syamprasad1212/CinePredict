@@ -1,3 +1,4 @@
+# Trains a Random Forest Regressor as an alternative model for movie rating prediction.
 
 import pandas as pd
 

@@ -1,3 +1,4 @@
+# Loads the saved Linear Regression model and predicts a rating for a given user and movie.
 
 import joblib
 import pandas as pd

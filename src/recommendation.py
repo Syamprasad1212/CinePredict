@@ -1,3 +1,5 @@
+# Finds similar movies using cosine similarity, excludes already-rated movies, and ranks recommendations using predicted ratings.
+
 
 import numpy as np
 import pandas as pd

@@ -1,3 +1,5 @@
+# Explores the MovieLens dataset to understand its structure, distributions, and rating patterns.
+
 import pandas as pd
 ratings = pd.read_csv('dataset/ratings.csv')
 movies = pd.read_csv('dataset/movies.csv')

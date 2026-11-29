@@ -1,3 +1,5 @@
+# Saves the selected trained model and supporting user/movie averages using Joblib for later predictions.
+
 import os
 import joblib
 import pandas as pd

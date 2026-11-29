@@ -1,3 +1,7 @@
+# Implements a Global Mean baseline that predicts the overall average rating for every movie.
+
+# Used as a simple benchmark to evaluate more advanced models.
+
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_squared_error, mean_absolute_error

@@ -1,3 +1,4 @@
+# Compares baseline and machine learning models using MAE and RMSE to identify the best-performing model.
 
 import pandas as pd
 

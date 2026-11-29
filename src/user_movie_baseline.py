@@ -1,3 +1,7 @@
+# Predicts ratings using the average ratings of a user and a movie.
+
+# Serves as a stronger baseline than the Global Mean model.
+
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_squared_error, mean_absolute_error

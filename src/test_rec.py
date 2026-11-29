@@ -1,3 +1,5 @@
+# Tests the complete movie recommendation pipeline and displays the top 5 recommendations for a sample user and movie.
+
 import pandas as pd
 
 from recommendation import (

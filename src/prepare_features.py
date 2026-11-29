@@ -1,3 +1,5 @@
+# Prepares user_mean and movie_mean features for training and evaluating machine learning models.
+
 import pandas as pd
 
 from sklearn.model_selection import train_test_split

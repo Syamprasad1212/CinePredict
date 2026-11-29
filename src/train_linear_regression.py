@@ -1,3 +1,5 @@
+# Trains a Linear Regression model using user and movie average ratings to predict movie ratings.
+
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_squared_error, mean_absolute_error
